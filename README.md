@@ -235,12 +235,6 @@ Wady:
 - wymaga dostarczenia pozycji kamer w zbiorze wejściowym
 
 
-
-
-
-## How to Use Diffusion Priors under Sparse Views? (NeurIPS 2024)
-Paweł
-
 ## FewViewGS (NeurIPS 2024)
 ### Problem:
 Synteza nowych widoków sceny (Novel View Synthesis, NVS) na podstawie niewielkiej liczby obrazów wejściowych, np. trzech zdjęć.
@@ -574,3 +568,4 @@ Jest to model dopasowania obrazów wykorzystany bezpośrednio w FewViewGS.
 1. Difix3D+ (CVPR 2025) 
 2. 3DGS-Enhancer (NeurIPS 2024)
 3. Generative Sparse-View Gaussian Splatting (CVPR 2025)
+4. How to Use Diffusion Priors under Sparse Views? (NeurIPS 2024)
